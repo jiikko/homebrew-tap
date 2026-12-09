@@ -8,8 +8,8 @@
 class ChromeSlackCli < Formula
   desc "Read-only CLI for Slack that borrows your Chrome login session"
   homepage "https://github.com/jiikko/slack-cli"
-  url "https://github.com/jiikko/slack-cli/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "7a4867731521cdad20628f5737d0552fca96f7710e600a3393b45fedc0c56e53"
+  url "https://github.com/jiikko/slack-cli/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "8faae4a3bff5af4c593dd7e34741ee2c4aaf29720b731e827e89da90315b309e"
   license "MIT"
   head "https://github.com/jiikko/slack-cli.git", branch: "main"
 
